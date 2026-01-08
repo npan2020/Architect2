@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact a California Licensed Architect for employment opportunities and consulting projects.">
+    <title>Contact | California Licensed Architect</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">ARCHITECT</div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content-section">
+            <h2>Contact</h2>
+            
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p>I am available for employment opportunities and consulting projects throughout California. Please use the form below to reach me, or contact me directly via email.</p>
+                <p style="margin-top: 1rem;">
+                    <strong>Email:</strong> your.email@example.com<br>
+                    <strong>Location:</strong> California<br>
+                    <strong>License:</strong> CA Architect (Active)
+                </p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+
+            <p style="text-align: center; margin-top: 2rem; color: var(--secondary-color);">
+                <em>All inquiries are typically responded to within 24 hours.</em>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 California Licensed Architect. All rights reserved.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">29 Years of Professional Excellence</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
